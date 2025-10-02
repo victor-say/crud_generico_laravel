@@ -8,7 +8,8 @@
     <link rel="stylesheet" href="{{asset('assets/css/style.css')}}">
 </head>
 <body>
-    <div class="container">
+    <div>
+{{-- class="container" --}}
         @yield('content')
     </div>
 </body>

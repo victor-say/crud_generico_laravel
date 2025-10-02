@@ -10,4 +10,6 @@
     <button type='subimit' >Delete</button>
 </form>
 
+<a href="{{ route('users.index') }}"> List Users</a>
+
 @endsection
